@@ -2,12 +2,12 @@
 * @author Evan Maddicks
 * @version 1.0.0
 * @date 2025-12-1
-* @fileoverview this program Write prompts the user for the starting and ending integers in a range of integers.
+* @fileoverview this program  prompts the user for the starting and ending integers in a range of integers.
 */
 
 //Prompt user for the start and end of the range
-let start: number = parseInt(prompt("Enter an integer for the start of the range:") as string);
-let end: number = parseInt(prompt("Enter an integer for the end of the range:") as string);
+const start: number = parseInt(prompt("Enter an integer for the start of the range:") as string);
+const end: number = parseInt(prompt("Enter an integer for the end of the range:") as string);
 
 //Variables
 let insideSum: number = 0;
